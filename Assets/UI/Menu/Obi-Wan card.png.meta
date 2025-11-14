@@ -5,12 +5,6 @@ TextureImporter:
   - first:
       213: 7366535725968506622
     second: Obi-Wan card_0
-  - first:
-      213: 1210777626010872318
-    second: Obi-Wan card_1
-  - first:
-      213: 8440506693116888495
-    second: Obi-Wan card_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -52,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -78,10 +72,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 1024
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -102,11 +96,24 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 1
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Obi-Wan card_0
+      name: Anakin Card_0
       rect:
         serializedVersion: 2
         x: 15
@@ -121,14 +128,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: efeb39396313b3660800000000000000
-      internalID: 7366535725968506622
+      spriteID: 40018c46e4b6df6e0800000000000000
+      internalID: -1802166291435876348
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Obi-Wan card_1
+      name: Anakin Card_1
       rect:
         serializedVersion: 2
         x: 784
@@ -143,14 +150,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ef96e5cf5db8dc010800000000000000
-      internalID: 1210777626010872318
+      spriteID: 121bb03ba743d1460800000000000000
+      internalID: 7213979879711944993
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Obi-Wan card_2
+      name: Anakin Card_2
       rect:
         serializedVersion: 2
         x: 868
@@ -165,8 +172,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fa50a8f1e14b22570800000000000000
-      internalID: 8440506693116888495
+      spriteID: 7af949bfec5560c00800000000000000
+      internalID: 866474325787844519
       vertices: []
       indices: 
       edges: []
@@ -175,7 +182,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -185,9 +192,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Obi-Wan card_0: 7366535725968506622
-      Obi-Wan card_1: 1210777626010872318
-      Obi-Wan card_2: 8440506693116888495
+      Anakin Card_0: -1802166291435876348
+      Anakin Card_1: 7213979879711944993
+      Anakin Card_2: 866474325787844519
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

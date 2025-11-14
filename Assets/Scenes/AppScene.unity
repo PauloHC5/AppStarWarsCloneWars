@@ -354,7 +354,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0, g: 0.098039225, b: 0.19607845, a: 0}
+  m_BackGroundColor: {r: 0, g: 0.098039225, b: 0.19607845, a: 1}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -553,10 +553,6 @@ PrefabInstance:
     - target: {fileID: 5607243373000952663, guid: f62454ffdb778bd44a56b08a38adb556, type: 3}
       propertyPath: m_Name
       value: Menu Canvas
-      objectReference: {fileID: 0}
-    - target: {fileID: 5607243373000952663, guid: f62454ffdb778bd44a56b08a38adb556, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

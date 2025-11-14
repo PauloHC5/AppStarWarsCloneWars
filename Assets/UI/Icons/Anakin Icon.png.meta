@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 705adb24665a01c4f901dc7a2009e47d
+guid: 33ff603d37895f34cb0b978ce4a89d53
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5473591222022859226
-    second: Use Free Action Buttom (2)_0
+      213: -5351281421697539438
+    second: Anakin Icon_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -72,8 +72,8 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 16384
-    resizeAlgorithm: 1
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
     textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
@@ -88,6 +88,19 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0

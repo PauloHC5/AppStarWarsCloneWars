@@ -1,31 +1,10 @@
 fileFormatVersion: 2
-guid: 0447a220784860c47b515df3be767bce
+guid: 705adb24665a01c4f901dc7a2009e47d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6974379576987726592
-    second: Obi-Wan Icon_0
-  - first:
-      213: 7883379626104923888
-    second: Obi-Wan Icon_1
-  - first:
-      213: -6973041653331009387
-    second: Obi-Wan Icon_2
-  - first:
-      213: -2439831253693495191
-    second: Obi-Wan Icon_3
-  - first:
-      213: -2591694858619553790
-    second: Obi-Wan Icon_4
-  - first:
-      213: 7319120582295665914
-    second: Obi-Wan Icon_5
-  - first:
-      213: 7324382309408692260
-    second: Obi-Wan Icon_6
-  - first:
-      213: 3089267445027586048
-    second: Obi-Wan Icon_7
+      213: 3417259596428602982
+    second: Use Free Action Buttom_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -93,10 +72,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 16384
-    resizeAlgorithm: 1
-    textureFormat: 4
-    textureCompression: 1
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -109,6 +88,19 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0

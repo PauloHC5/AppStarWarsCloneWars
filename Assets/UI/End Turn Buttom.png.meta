@@ -1,31 +1,10 @@
 fileFormatVersion: 2
-guid: 3b39d02b0e3d1a046a92d9ce88942090
+guid: c34aff889b992ef44bfa6324c57b041b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4077248614133462480
-    second: Mace Windu Icon_0
-  - first:
-      213: 7747434519606753663
-    second: Mace Windu Icon_1
-  - first:
-      213: 3041170027381074307
-    second: Mace Windu Icon_2
-  - first:
-      213: -2457135592253112039
-    second: Mace Windu Icon_3
-  - first:
-      213: 6399366965936028391
-    second: Mace Windu Icon_4
-  - first:
-      213: -5754938370523619409
-    second: Mace Windu Icon_5
-  - first:
-      213: -3285327288236293579
-    second: Mace Windu Icon_6
-  - first:
-      213: -8709653786498526130
-    second: Mace Windu Icon_7
+      213: 971833452017413086
+    second: End Turn Buttom_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -93,10 +72,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 16384
-    resizeAlgorithm: 1
-    textureFormat: 4
-    textureCompression: 1
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -109,6 +88,19 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0

@@ -907,10 +907,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7382950822096474266}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -56}
-  m_SizeDelta: {x: 523.65, y: 250.90002}
+  m_AnchorMin: {x: 0.13320217, y: 0.8288624}
+  m_AnchorMax: {x: 0.86679786, y: 0.961}
+  m_AnchoredPosition: {x: 0.000030517578, y: 3.7999878}
+  m_SizeDelta: {x: -0.3499756, y: 82.900024}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!222 &8683976381159092596
 CanvasRenderer:
@@ -2106,7 +2106,7 @@ MonoBehaviour:
   - {fileID: 5513835998086697393}
   jediProperties:
   - jedi: 0
-    icon: {fileID: 21300000, guid: bb26eb0d41bb6374ab4fb67e2ddebaeb, type: 3}
+    icon: {fileID: 21300000, guid: 33ff603d37895f34cb0b978ce4a89d53, type: 3}
     jediName: Anakin Skywalker
     jediFreeAction: "Ataque. Voc\xEA pode usar quaisquer das suas cartas como se
       fossem\t      durante esse ataque"
@@ -2475,7 +2475,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: bb26eb0d41bb6374ab4fb67e2ddebaeb, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 33ff603d37895f34cb0b978ce4a89d53, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1

@@ -1,31 +1,10 @@
 fileFormatVersion: 2
-guid: f51621f9ac2a10f4cb65db441510edfa
+guid: 48fe7191a2cb0ae409025c8e08a7a87a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1833536111304929779
-    second: Aayla Icon_0
-  - first:
-      213: 6173703751098983545
-    second: Aayla Icon_1
-  - first:
-      213: 8811774531096028983
-    second: Aayla Icon_2
-  - first:
-      213: 6951944668022797930
-    second: Aayla Icon_3
-  - first:
-      213: 1955718995046405172
-    second: Aayla Icon_4
-  - first:
-      213: -7818630987032894329
-    second: Aayla Icon_5
-  - first:
-      213: 6863250518634327801
-    second: Aayla Icon_6
-  - first:
-      213: -9180523317741333170
-    second: Aayla Icon_7
+      213: 2799190417437532751
+    second: Yoda Icon_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -93,8 +72,8 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 16384
-    resizeAlgorithm: 1
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
     textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
@@ -109,6 +88,19 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0

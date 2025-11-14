@@ -1,31 +1,10 @@
 fileFormatVersion: 2
-guid: 48fe7191a2cb0ae409025c8e08a7a87a
+guid: 1e9a22e5f03b62a4bbeab5dd99391dd1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2799190417437532751
-    second: Yoda Icon_0
-  - first:
-      213: 4003963888440671063
-    second: Yoda Icon_1
-  - first:
-      213: -8646985517979532711
-    second: Yoda Icon_2
-  - first:
-      213: -7641529827716039546
-    second: Yoda Icon_3
-  - first:
-      213: -3797608385951491109
-    second: Yoda Icon_4
-  - first:
-      213: -2466300598859898318
-    second: Yoda Icon_5
-  - first:
-      213: 6148974189252614717
-    second: Yoda Icon_6
-  - first:
-      213: -5863270460814399074
-    second: Yoda Icon_7
+      213: 2714070169929181003
+    second: Luminara Icon_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -93,10 +72,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 16384
-    resizeAlgorithm: 1
-    textureFormat: 4
-    textureCompression: 1
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -109,6 +88,19 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0

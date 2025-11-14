@@ -1,31 +1,10 @@
 fileFormatVersion: 2
-guid: 1e9a22e5f03b62a4bbeab5dd99391dd1
+guid: f51621f9ac2a10f4cb65db441510edfa
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2714070169929181003
-    second: Luminara Icon_0
-  - first:
-      213: -6549241322539895024
-    second: Luminara Icon_1
-  - first:
-      213: 1434780387592812450
-    second: Luminara Icon_2
-  - first:
-      213: 512110114471787381
-    second: Luminara Icon_3
-  - first:
-      213: -2863700993031660558
-    second: Luminara Icon_4
-  - first:
-      213: -4075257284028224526
-    second: Luminara Icon_5
-  - first:
-      213: 3816063404359949736
-    second: Luminara Icon_6
-  - first:
-      213: 1591616028910959807
-    second: Luminara Icon_7
+      213: 1833536111304929779
+    second: Aayla Icon_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -93,8 +72,8 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 16384
-    resizeAlgorithm: 1
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
     textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
@@ -109,6 +88,19 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 16384
+    resizeAlgorithm: 1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
